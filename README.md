@@ -11,7 +11,8 @@ This is the optional practice notebook of the book *Artificial Intelligence in P
 
 1. Press the button **Open in Colab** above. You need a Google account.
 2. Press the round button with the triangle beside each box, from top to bottom.
-3. Change the values in the boxes and press the button again. You do not have to read or write any code.
+3. The first time, Google warns you that it did not write this notebook. It does so for every notebook that comes from GitHub. Check that the address of the page contains `y3korea/ai-in-physical-therapy`, and then continue.
+4. Change the values in the boxes and press the button again. You do not have to read or write any code.
 
 ## Please note
 
