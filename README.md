@@ -1,5 +1,17 @@
 # AI in Physical Therapy: try it yourself
 
+**한국어** (English below)
+
+[![코랩에서 한국어 노트북 열기](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/y3korea/ai-in-physical-therapy/blob/main/AI_in_Physical_Therapy_Practice_ko.ipynb?hl=ko)
+
+책 『인공지능 물리치료』의 선택 실습 노트북이다. 위의 단추를 누르면 한국어 노트북이 열린다. 구글 계정만 있으면 되고 설치할 것은 없다. 코랩을 처음 쓴다면 노트북 맨 앞의 **처음 쓰는 분 안내**부터 읽는다.
+
+**실제 환자에 관한 것은 아무것도 입력하거나 올리지 않는다.** 연습용 숫자면 충분하다.
+
+---
+
+**English**
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/y3korea/ai-in-physical-therapy/blob/main/AI_in_Physical_Therapy_Practice.ipynb)
 
 This is the optional practice notebook of the book *Artificial Intelligence in Physical Therapy*. The book is complete without it.
