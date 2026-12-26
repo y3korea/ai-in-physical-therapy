@@ -4,7 +4,7 @@
 
 This is the optional practice notebook of the book *Artificial Intelligence in Physical Therapy*. The book is complete without it.
 
-- **Part A** has one short experience for each chapter: learning by accident, measurement error, false alarms, honest risk numbers, a tiny chatbot, and more.
+- **Part A** has one short experience for most chapters: learning by accident, measurement error, false alarms, honest risk numbers, a tiny chatbot, and more.
 - **Part B** has six Clinic Labs about measurements that physical therapists record every day: range of motion, strength, balance, walking, posture, and change before and after treatment.
 
 ## How to use it
