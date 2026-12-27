@@ -47,7 +47,7 @@ This second notebook draws all 81 charts and diagrams of the book again, in Engl
 
 ## Authors
 
-이병국, 윤강준, 최태석, 허서윤, 장유성, Wansuk Choi (최완석, corresponding author)
+Byung Gook Lee (이병국), Gang-Joon Yoon (윤강준), Taeseok Choi (최태석), Seoyoon Heo (허서윤), Yusung Jang (장유성), Wansuk Choi (최완석, corresponding author)
 
 Produced by the Korean Society for Artificial Intelligence in Rehabilitation (KSAIR, 대한재활인공지능학회): [www.ksair.org](https://www.ksair.org)
 
