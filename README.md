@@ -12,7 +12,7 @@
 
 [![코랩에서 도표 노트북 열기](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/y3korea/ai-in-physical-therapy/blob/main/AI_in_Physical_Therapy_Figures.ipynb?hl=ko)
 
-책의 도표와 도식 83개를 다시 그리는 노트북이다. 첫 칸의 `LANG`을 `ko`로 바꾸고 위쪽 메뉴에서 **런타임 → 모두 실행**을 누른다. 1분쯤 걸린다. 도표 38개는 발표된 숫자로 새로 그렸고, 도식 45개는 이 책을 위해 그렸다. 지어낸 숫자를 쓴 도식에는 그렇게 적혀 있다. 그림마다 아래에 근거 링크가 있다.
+책의 도표와 도식 84개를 다시 그리는 노트북이다. 첫 칸의 `LANG`을 `ko`로 바꾸고 위쪽 메뉴에서 **런타임 → 모두 실행**을 누른다. 1분쯤 걸린다. 도표 38개는 발표된 숫자로 새로 그렸고, 도식 46개는 이 책을 위해 그렸다. 지어낸 숫자를 쓴 도식에는 그렇게 적혀 있다. 그림마다 아래에 근거 링크가 있다.
 
 ---
 
@@ -36,7 +36,7 @@ This is the optional practice notebook of the book *Artificial Intelligence in P
 
 [![Open the figures notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/y3korea/ai-in-physical-therapy/blob/main/AI_in_Physical_Therapy_Figures.ipynb)
 
-This second notebook draws all 83 charts and diagrams of the book again, in English or Korean. Choose **Runtime → Run all**. It takes about one minute. For Korean figures, change `LANG` in the first box to `ko` first. The 38 charts are drawn new from published numbers, and the 45 diagrams were drawn for this book. A diagram with invented numbers says so. The sources are linked below each picture.
+This second notebook draws all 84 charts and diagrams of the book again, in English or Korean. Choose **Runtime → Run all**. It takes about one minute. For Korean figures, change `LANG` in the first box to `ko` first. The 38 charts are drawn new from published numbers, and the 46 diagrams were drawn for this book. A diagram with invented numbers says so. The sources are linked below each picture.
 
 ## Please note
 
